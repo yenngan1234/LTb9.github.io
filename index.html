@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bảng điểm</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #D6F4ED;
+            padding: 40px;
+            text-align: center;
+        }
+
+        table {
+            width: 90%;
+            margin: 0 auto 40px auto;
+            border-collapse: collapse;
+            background: white;
+            font-size: 20px;
+        }
+
+        th, td {
+            border: 2px solid black;
+            padding: 18px;
+        }
+
+        th {
+            font-weight: 600;
+            font-size: 22px;
+        }
+
+        /* Màu header từng cột */
+        th:nth-child(1) { border-color: #1E40FF; color: #1E40FF; }
+        th:nth-child(2) { border-color: red; color: red; }
+        th:nth-child(3) { border-color: orange; color: orange; }
+        th:nth-child(4) { border-color: green; color: green; }
+
+        /* Nút quay về */
+        .btn-back {
+            padding: 12px 28px;
+            font-size: 18px;
+            color: white;
+            background: #4CAF50;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: 0.2s;
+        }
+
+        .btn-back:hover {
+            background: #43a047;
+        }
+    </style>
+</head>
+<body>
+
+    <h1 style="margin-bottom: 30px;">Bảng điểm</h1>
+
+    <table>
+        <tr>
+            <th>Họ tên</th>
+            <th>Toán</th>
+            <th>Vật lí</th>
+            <th>Hóa học</th>
+        </tr>
+
+        <tr>
+            <td>Võ Thành Danh</td>
+            <td>7.5</td>
+            <td>7.0</td>
+            <td>6.0</td>
+        </tr>
+
+        <tr>
+            <td>Nguyễn Phi Vũ</td>
+            <td>6.0</td>
+            <td>7.0</td>
+            <td>7.5</td>
+        </tr>
+    </table>
+
+  <a href="index.html">
+    <button class="back-btn">Quay về trang chủ</button>
+</a>
+
+</body>
+</html>
